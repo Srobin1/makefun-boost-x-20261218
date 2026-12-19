@@ -1,0 +1,5 @@
+# Round note, 19 December 2026
+
+Today's four originals were each opened and verified before drafting, and all sit comfortably inside the pool. FootballGPT leads because a coaching assistant reaching $38.9K in revenue shows how willingly niche professionals pay for planning help. AI Renamer follows as the classic boring-pain utility, nearly eight thousand dollars earned from fixing messy filenames. Levla takes the third slot after doing $30K in 28 days with AI writing most of its code, a habit tracker with RuneScape flavour that people clearly pay for. The deterministic JSONL dedupe bounty closes the set, a dry but precise task where duplicate events quietly break dashboards.
+
+Every quote is fresh wording with its own play code, a @makefunai mention, and a question readers can answer from their own work. Posts leave @Antoniz68 one hour apart, each original liked first, each live post then filed on CheoX for fifty replies, and the manifest plus entry refreshed after every slot so the submission mirrors exactly what is live on X.
